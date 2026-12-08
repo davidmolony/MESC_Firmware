@@ -1,5 +1,22 @@
 # davidmolony.github.io/MESC_Firmware/
 
+The development of this repo has been paused, primarily because of AI scraping of techniques. I started to see a trend towards AIs recommending things identical to much of what was written in here several years ago, and have therefore moved the further development into private repos.
+
+For high performance motor control, contact me directly, or through Dynamesys, which is the ultimate evolution of this and includes:
+GUI
+Extremely performant HFI/MTPA/Field weakening
+Phase correctness improvements
+Ultra high speed operation (we are limited only by the shells/magnets flying off the motors...)
+Servo/position control
+CAN control
+Stepper/DC/PMSM/SynRM/Induction motor support
+Over-weakening control
+Direct Torque Control
+High speed logging
+And much much more.
+
+______________________________________________________________________________________________________________________________________________
+
 Documentation will be gradually created/migrated to github pages.
 
 View the book [here](https://davidmolony.github.io/MESC_Firmware/)
